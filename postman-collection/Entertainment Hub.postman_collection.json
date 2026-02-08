@@ -1,0 +1,444 @@
+{
+  "info": {
+    "_postman_id": "c07260ae-d34f-49dd-aaed-ae766d4fa010",
+    "name": "Entertainment Hub",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "26588313",
+    "_collection_link": "https://go.postman.co/collection/26588313-c07260ae-d34f-49dd-aaed-ae766d4fa010?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Third Party Api",
+      "item": [
+        {
+          "name": "Movies and Series",
+          "item": [
+            {
+              "name": "Top 100 movies list",
+              "request": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "x-rapidapi-host",
+                    "value": " imdb-top-100-movies.p.rapidapi.com",
+                    "type": "text"
+                  },
+                  {
+                    "key": "x-rapidapi-key",
+                    "value": " 7e4fb4299emsha2101230f53ab60p1dae9cjsn5552ab594575",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "https://imdb-top-100-movies.p.rapidapi.com/",
+                  "protocol": "https",
+                  "host": [
+                    "imdb-top-100-movies",
+                    "p",
+                    "rapidapi",
+                    "com"
+                  ],
+                  "path": [
+                    ""
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "get by id movies",
+              "request": {
+                "method": "GET",
+                "header": []
+              },
+              "response": []
+            },
+            {
+              "name": "series",
+              "request": {
+                "method": "GET",
+                "header": []
+              },
+              "response": []
+            },
+            {
+              "name": "get by id series",
+              "request": {
+                "method": "GET",
+                "header": []
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "Musics",
+          "item": [
+            {
+              "name": "Music Search api",
+              "request": {
+                "method": "GET",
+                "header": []
+              },
+              "response": []
+            },
+            {
+              "name": "New Request",
+              "request": {
+                "method": "GET",
+                "header": []
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "Books",
+          "item": [
+            {
+              "name": "New Request",
+              "request": {
+                "method": "GET",
+                "header": []
+              },
+              "response": []
+            }
+          ],
+          "description": "StartFragment\n\n- [https://openlibrary.org/search.json?q=the+lord+of+the+rings](https://openlibrary.org/search.json?q=the+lord+of+the+rings)  \n    \n- [https://openlibrary.org/search.json?title=the+lord+of+the+rings](https://openlibrary.org/search.json?title=the+lord+of+the+rings)  \n    \n- [https://openlibrary.org/search.json?author=tolkien&amp;sort=new](https://openlibrary.org/search.json?author=tolkien&sort=new)  \n    \n- [https://openlibrary.org/search.json?q=the+lord+of+the+rings&amp;page=2](https://openlibrary.org/search.json?q=the+lord+of+the+rings&page=2)  \n    \n- [https://openlibrary.org/search/authors.json?q=twain](https://openlibrary.org/search/authors.json?q=twain)\n    \n\nEndFragment"
+        }
+      ]
+    },
+    {
+      "name": "User Module",
+      "item": [
+        {
+          "name": "Api Testing Module",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:5000/health",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "health"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "User Routes Testing",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:5000/user/test",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "user",
+                "test"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "User Register",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\": \"Joyal Shaji\",\r\n    \"email\": \"joyalshaji135@gmail.com\",\r\n    \"password\": \"12345678\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/user/register",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "user",
+                "register"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "User Login",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"email\": \"joyalshaji135@gmail.com\",\r\n    \"password\": \"12345678\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/auth/login",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Wish List",
+      "item": [
+        {
+          "name": "Add WishList",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"userId\": \"6988d06e5368945354e7e816\",\r\n    \"movieId\": \"16\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/wish-list/add",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "wish-list",
+                "add"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get WishList",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"userId\": \"6988d06e5368945354e7e816\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/wish-list/get",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "wish-list",
+                "get"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Remove WishList",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"userId\": \"6988d06e5368945354e7e816\",\r\n    \"movieId\": \"12\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/wish-list/remove",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "wish-list",
+                "remove"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Comment Module",
+      "item": [
+        {
+          "name": "Add Comment Api",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"userId\": \"6988d06e5368945354e7e816\",\r\n    \"movieId\": \"12\",\r\n    \"comment\": \"Just For Fun\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/comments/add",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "comments",
+                "add"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get All Comments",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:5000/comments/get",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "comments",
+                "get"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "New Request",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"comment\": \"Second Just For Fun\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/comments/edit/6988e069a97c566326c43636",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "comments",
+                "edit",
+                "6988e069a97c566326c43636"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "New Request",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:5000/comments/delete/6988e069a97c566326c43636",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "comments",
+                "delete",
+                "6988e069a97c566326c43636"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
