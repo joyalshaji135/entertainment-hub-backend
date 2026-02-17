@@ -2,6 +2,8 @@ import express from "express";
 
 import dotenv from "dotenv";
 
+import cors from "cors";
+
 import userRouter from "./routes/user.routes.js";
 
 import authRouter from "./routes/auth.routes.js";
@@ -19,6 +21,27 @@ const app = express();
 app.use(express.json());
 
 app.use(express.urlencoded({ extended: true }));
+
+// cors
+const corsOptions = {
+  origin: (origin, callback) => {
+    // allow requests with no origin (Postman, mobile apps)
+    if (!origin) return callback(null, true);
+
+    const allowedOrigins = [process.env.CLIENT_URL];
+
+    if (allowedOrigins.includes(origin)) {
+      callback(null, true);
+    } else {
+      callback(new Error("Not allowed by CORS"));
+    }
+  },
+  methods: ["GET", "POST", "PUT", "PATCH", "DELETE"],
+  allowedHeaders: ["Content-Type", "Authorization"],
+  credentials: true,
+};
+
+app.use(cors(corsOptions));
 
 // Routes
 // User Routes

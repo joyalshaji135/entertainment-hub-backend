@@ -36,3 +36,16 @@
 {"level":"info","message":"Movie added to wish list successfully","service":"entertainment-hub-api","timestamp":"2026-02-09 00:57:29"}
 {"level":"info","message":"User authenticated successfully","service":"entertainment-hub-api","timestamp":"2026-02-09 00:58:16"}
 {"level":"info","message":"Movie added to wish list successfully","service":"entertainment-hub-api","timestamp":"2026-02-09 00:58:17"}
+{"level":"info","message":"User registered successfully","service":"entertainment-hub-api","timestamp":"2026-02-17 17:04:14"}
+{"level":"info","message":"User registered successfully","service":"entertainment-hub-api","timestamp":"2026-02-17 17:09:11"}
+{"level":"info","message":"User logged in successfully","service":"entertainment-hub-api","timestamp":"2026-02-17 17:09:12"}
+{"level":"info","message":"User logged in successfully","service":"entertainment-hub-api","timestamp":"2026-02-17 17:22:40"}
+{"level":"info","message":"User logged in successfully","service":"entertainment-hub-api","timestamp":"2026-02-17 17:24:16"}
+{"level":"info","message":"User logged in successfully","service":"entertainment-hub-api","timestamp":"2026-02-17 17:26:25"}
+{"level":"info","message":"User logged in successfully","service":"entertainment-hub-api","timestamp":"2026-02-17 17:54:57"}
+{"level":"info","message":"User logged in successfully","service":"entertainment-hub-api","timestamp":"2026-02-17 17:55:14"}
+{"level":"info","message":"User logged in successfully","service":"entertainment-hub-api","timestamp":"2026-02-17 18:32:52"}
+{"level":"info","message":"User logged in successfully","service":"entertainment-hub-api","timestamp":"2026-02-17 18:34:34"}
+{"level":"info","message":"User registered successfully","service":"entertainment-hub-api","timestamp":"2026-02-17 23:00:58"}
+{"level":"info","message":"User logged in successfully","service":"entertainment-hub-api","timestamp":"2026-02-17 23:00:59"}
+{"level":"info","message":"User logged in successfully","service":"entertainment-hub-api","timestamp":"2026-02-17 23:01:33"}
