@@ -1,11 +1,14 @@
 import { Router } from "express";
-import { userRegistration } from "../controller/user.controller.js";
+import { userRegistration, getUserDetails } from "../controller/user.controller.js";
 
 const userRouter = Router();
 
 // Register
 
 userRouter.post("/register", userRegistration);
+
+// get user details
+userRouter.get("/get-user-details/:id", getUserDetails);
 
 // Testing Api
 

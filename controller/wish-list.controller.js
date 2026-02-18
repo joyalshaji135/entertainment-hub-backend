@@ -6,7 +6,7 @@ import User from "../models/user.model.js";
 export const addToWishList = async (req, res) => {
     try {
 
-        const { userId, movieId } = req.body;
+        const { userId, sourceId } = req.body;
 
         const user = await User.findById(userId);
         if (!user) {
@@ -18,29 +18,30 @@ export const addToWishList = async (req, res) => {
         
         // already added movie validation
 
-        const existingWishList = await WishList.findOne({ userId, movieId });
+        const existingWishList = await WishList.findOne({ userId, sourceId });
         if (existingWishList) {
             return res.status(400).json({
                 status: "error",
-                message: "Movie already added to wish list"
+                message: "Source already added to wish list"
             });
         }
 
-        const wishList = new WishList({ userId, movieId });
+        const wishList = new WishList({ userId, sourceId });
         await wishList.save();
 
-        logger.info("Movie added to wish list successfully");
+        logger.info("Source added to wish list successfully");
 
         return res.status(201).json({
             status: "success",
-            message: "Movie added to wish list successfully",
+            message: "Source added to wish list successfully",
             data: wishList
         });
     } catch (error) {
-        logger.error("Error adding movie to wish list: %o", error);
+        logger.error("Error adding source to wish list: %o", error);
         return res.status(500).json({
             status: "error",
-            message: "Internal server error"
+            message: "Internal server error",
+            response: error.message
         });
     }
 }

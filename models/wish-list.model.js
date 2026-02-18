@@ -6,7 +6,7 @@ const wishListSchema = new mongoose.Schema({
         ref: "User",
         required: true,
     },
-    movieId: {
+    sourceId: {
         type: String,
         required: true
     }

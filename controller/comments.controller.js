@@ -4,8 +4,8 @@ import logger from "../utils/logger.js";
 // Add Comment
 export const addComment = async (req, res) => {
     try {
-        const { userId, movieId, comment } = req.body;
-        const commentData = new Comment({ userId, movieId, comment });
+        const { userId, movieId, comment, rating } = req.body;
+        const commentData = new Comment({ userId, movieId, comment, rating });
 
         // already added comment validation
 

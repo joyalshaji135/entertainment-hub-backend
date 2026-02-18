@@ -112,3 +112,21 @@ export const changePassword = async(req, res) => {
         });
     }
 };
+
+// Get User Details
+export const getUserDetails = async(req, res) => {
+    try {
+        const userId = req.params.id;
+        const user = await User.findById(userId);
+        return res.status(200).json({
+            status: "success",
+            message: "User details fetched successfully",
+            data: user
+        });
+    } catch (error) {
+        return res.status(500).json({
+            status: "error",
+            message: "Internal server error"
+        });
+    }
+};
