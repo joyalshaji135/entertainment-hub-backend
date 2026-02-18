@@ -49,8 +49,12 @@ export const addToWishList = async (req, res) => {
 // Get WishList
 export const getWishList = async (req, res) => {
     try {
-        const userId = req.body.userId;
-        const wishList = await WishList.find({ userId });
+        const Id = req.params.userId;
+        console.log(Id);
+        
+        const wishList = await WishList.find({ userId: Id })
+        .populate("userId", "name email")
+        .select("-__v -createdAt -updatedAt");
         return res.status(200).json({
             status: "success",
             message: "Wish list fetched successfully",

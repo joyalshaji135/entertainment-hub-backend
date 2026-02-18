@@ -7,7 +7,7 @@ const wishListRouter = Router();
 wishListRouter.post("/add", wishListController.addToWishList);
 
 // Get WishList
-wishListRouter.get("/get", wishListController.getWishList);
+wishListRouter.get("/get/:userId", wishListController.getWishList);
 
 // Remove from WishList
 wishListRouter.post("/remove", wishListController.removeFromWishList);
